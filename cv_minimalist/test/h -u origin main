@@ -1,0 +1,425 @@
+[33mcommit 04b5f5fa77bb6aa68396d9437210a1cb1f1f550f[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m
+Author: Fadliirjiyansy <muhammad.irjiyansyah@gmail.com>
+Date:   Fri Mar 28 22:45:19 2025 +0700
+
+    Initial commit: Personal website with CV
+
+[33mcommit 4bb244f5ffaca27a246c6ec07e76513858b1aaca[m
+Author: David H <david.hc@students.salle.url.edu>
+Date:   Fri Jan 3 21:18:13 2025 +0100
+
+    Refactor Dockerfile to multi-stage version (#77)
+
+[33mcommit 47fe82a120fe8f8add4b9f38a6dc3044da3c3310[m
+Author: Ayam Dobhal <me@iamdobhal.dev>
+Date:   Fri Dec 27 20:26:40 2024 +0530
+
+    feat: use "ctrl" instead of command button for non mac clients (#93)
+    
+    * feat: use "ctrl" instead of command button for non mac clients
+    
+    * fix: move `isMac` variable out of useEffect
+
+[33mcommit 89bc5d7772f523773eb6974e39cbc25dc0c10103[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Wed Dec 4 10:45:18 2024 +0100
+
+    Open graph fix
+
+[33mcommit d0217185c48270a711de676700ac35d66eeddf0d[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Wed Dec 4 10:42:39 2024 +0100
+
+    Code cleanup
+
+[33mcommit 8db2b9c4279d51a27e5c583acfe4367f597c061c[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 3 22:57:00 2024 +0100
+
+    Added open graph image
+
+[33mcommit 7162c7f5c2d56429ed9067c1ec207d7b111a1b33[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 3 22:43:46 2024 +0100
+
+    Further component split
+
+[33mcommit 33ff9785c7b43cd4729f5b737ed514dbb38546fa[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 3 22:25:51 2024 +0100
+
+    Projects related components improvements
+
+[33mcommit 9342f1929691bbee25b0d4b2dea562fc3d77c303[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 3 21:29:13 2024 +0100
+
+    Code cleanup
+
+[33mcommit 20762d6a5eb40f9c75e44f979aeeab69991573bf[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 3 21:19:12 2024 +0100
+
+    Start proper code cleanup - work experience
+
+[33mcommit 9749ccfd16e402fd8481264ee1842d8f232f74b5[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Sun Dec 1 20:56:11 2024 +0100
+
+    Updated data
+
+[33mcommit 8b8cae6c5039373cf551628070269d54f3c48ad4[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Jun 4 09:53:41 2024 +0200
+
+    Layout improvements, data update
+
+[33mcommit e5e34c42edc2c852c4d97ea376c77c3531b3a3f6[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Sun Apr 14 14:07:32 2024 +0200
+
+    Enabled introspection
+
+[33mcommit 2390a3a5f3d32355d5a3c9b35d3cf157c629f1ed[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Sun Apr 14 14:00:03 2024 +0200
+
+    Add graphql studio
+
+[33mcommit bfdb1d5d8b0764cc1262482961d2f9d4307d5c1e[m
+Merge: 27b6a8b 82fd007
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Sun Apr 14 13:51:34 2024 +0200
+
+    Merge branch 'main' of github.com:BartoszJarocki/cv
+
+[33mcommit 27b6a8bd294743dfeea647340fea6d6c8d775c18[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Sun Apr 14 13:50:04 2024 +0200
+
+    Added GraphQL api
+
+[33mcommit 82fd00759c5a830714233745e1a77a237ad0dae4[m
+Author: Elia Maino <eliamaino@gmail.com>
+Date:   Fri Apr 5 22:52:13 2024 +0200
+
+    Fallback value for work.end (#8)
+
+[33mcommit 7b40b0b2eed11103c49fc9266a3fed84206e7a2f[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Thu Jan 18 23:45:23 2024 +0100
+
+    Added analytics
+
+[33mcommit 010b7fe655432055a96f50506ddf73f3650b0b8c[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Jan 16 21:49:33 2024 +0100
+
+    Added Vercel deploy button
+
+[33mcommit 787afb5a18ed937650fbd04e9d1518101de7bc10[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Jan 16 21:48:59 2024 +0100
+
+    Revert "Display the correct button based on the user platform (#46)"
+    
+    This reverts commit 732668a5c223f483144ef99dd775df8a7c174880.
+
+[33mcommit 732668a5c223f483144ef99dd775df8a7c174880[m
+Author: Girges Scandar <25529286+scandar@users.noreply.github.com>
+Date:   Tue Jan 16 21:07:59 2024 +0100
+
+    Display the correct button based on the user platform (#46)
+    
+    * Display the correct button based on the user platform
+    
+    * remove useState and memoize platform
+
+[33mcommit 80273a2be24e46184dd6e932247a02f833e77db0[m
+Merge: 88f4288 5243a18
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Sun Jan 14 20:53:21 2024 +0100
+
+    Merge pull request #44 from MatheusFerreiraZx/patch-1
+    
+    Update README.md
+
+[33mcommit 5243a18c4dc38e68f37ed9bd52a9fd398df01a88[m
+Author: Matheus Ferreira <Mathferreiranasc12@gmail.com>
+Date:   Sun Jan 14 15:13:02 2024 -0300
+
+    Update README.md
+    
+    fix/typing error in readme.
+
+[33mcommit 88f4288885f36b48ba000072f3fe919754755d54[m
+Merge: 5c0a619 cdd8903
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Thu Jan 4 20:44:58 2024 +0100
+
+    Merge pull request #40 from Jiksi/main
+    
+    feat: Update tailwind styles
+
+[33mcommit cdd89033d2e44d51ee8b9cde86b077907359e54b[m
+Author: Zhicxi Azis Pramana <zhicxiap99@gmail.com>
+Date:   Thu Jan 4 14:23:00 2024 +0800
+
+    feat: Update tailwind styles
+
+[33mcommit 5c0a61989eb98cf0f240d5042ceda8457f2935f0[m
+Merge: 62141e5 172cefd
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Sun Dec 31 12:08:03 2023 +0100
+
+    Merge pull request #20 from davidhfrankelcodes/main
+
+[33mcommit 62141e5f5cc52817a5b337bd07382c093a1cbd39[m
+Merge: 451837b a2594a0
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Sun Dec 31 12:07:16 2023 +0100
+
+    Merge pull request #25 from hemik000/feat/#24
+
+[33mcommit a2594a0173c45aa84f61d3f8c7fb92ce8ee4d193[m
+Author: Hemik Vijay <hemikkamli@gmail.com>
+Date:   Sun Dec 31 09:06:05 2023 +0530
+
+    removed {} from the props
+
+[33mcommit 172cefdf193a433d0fc0e11b86670b9433ee5185[m
+Author: David Frankel <davidhfrankelcodes@gmail.com>
+Date:   Sat Dec 30 11:12:01 2023 -0600
+
+    restart in compose file
+
+[33mcommit 99a63d7d819a01b83efe34b807a1f282be36efa5[m
+Author: David Frankel <davidhfrankelcodes@gmail.com>
+Date:   Sat Dec 30 09:56:21 2023 -0600
+
+    Docker instructions
+
+[33mcommit 4aa9119d8b4408d0d621adc3ab1cf431c89c609e[m
+Author: Hemik Vijay <hemikkamli@gmail.com>
+Date:   Sat Dec 30 14:18:34 2023 +0530
+
+    add: commant button for small screen device
+
+[33mcommit 0f5a728ecc81034cdcdb6aed008c7c838d2c98ba[m
+Author: David Frankel <davidhfrankelcodes@gmail.com>
+Date:   Fri Dec 29 16:36:16 2023 -0600
+
+    fixed typo
+
+[33mcommit c8d629ea2586c7355f46e2ccdaa5e29cbc9836cd[m
+Author: David Frankel <davidhfrankelcodes@gmail.com>
+Date:   Fri Dec 29 16:31:13 2023 -0600
+
+    dockerized
+
+[33mcommit 451837b76451a7a67c76318ed3b9a70b68f5cbb9[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Fri Dec 29 22:20:00 2023 +0100
+
+    Grammar fix
+
+[33mcommit 9ce20cc6aae2739d4bfb0c79bc6cf309543a19c3[m
+Merge: 1ad06bc 1388ad8
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Fri Dec 29 21:05:40 2023 +0100
+
+    Merge pull request #18 from OmitNomis/chore/clean_imports
+    
+    chore: clean image and logo imports
+
+[33mcommit 1ad06bcfff3cc9ea89442b319a424e800ad67fdf[m
+Merge: 478cd85 c4b2cc4
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Fri Dec 29 21:04:39 2023 +0100
+
+    Merge pull request #19 from OmitNomis/chore/update_docs
+    
+    chore: update docs
+
+[33mcommit c4b2cc4623933c386d3714356b3c345d6924c746[m
+Author: OmitNomis <simon98190@gmail.com>
+Date:   Fri Dec 29 21:35:27 2023 +0545
+
+    chore: update docs
+
+[33mcommit 1388ad81707a322ee43856c75737bb4610114381[m
+Author: OmitNomis <simon98190@gmail.com>
+Date:   Fri Dec 29 21:15:32 2023 +0545
+
+    chore: clean image and logo imports
+
+[33mcommit 478cd8582ef1315eb8fe46d8370628f62fb9328e[m
+Merge: 66ba642 e52b480
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Thu Dec 28 22:32:06 2023 +0100
+
+    Merge pull request #13 from SujithThirumalaisamy/main
+    
+    #2 Added Instruction to start the project locally
+
+[33mcommit e52b48020a071fd716a43db8bdf8797562619a48[m
+Author: Sujith Thriumalaisamy <sujithmasi1267@gmail.com>
+Date:   Fri Dec 29 00:59:34 2023 +0530
+
+    #2 Added Instruction to start the project locally
+
+[33mcommit 66ba64233a149360651ca87c89d4e9ed62447d6b[m
+Merge: f6f5bff c46a00a
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Wed Dec 27 22:45:19 2023 +0100
+
+    Merge pull request #6 from swaroopar/feature/fixWarnings
+    
+    fix lint warnings & errors
+
+[33mcommit f6f5bffed7c1e3342dae0d39bdfada1397c000cb[m
+Merge: e8c79d2 62cdd22
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Wed Dec 27 09:09:39 2023 +0100
+
+    Merge pull request #4 from mitul-s/main
+    
+    Fix HTML structure for heading links
+
+[33mcommit c46a00a7279c27a8ff743be6861eabea109bbd76[m
+Author: swaroopar <swaroop.akulu.raghupathy@huawei.com>
+Date:   Wed Dec 27 05:38:00 2023 +0000
+
+    fix lint warnings errors
+
+[33mcommit 62cdd22c6af9eab404c6cef36930fe0985842012[m
+Author: Mitul Shah <mitulxshah@gmail.com>
+Date:   Tue Dec 26 19:04:04 2023 -0500
+
+    fix button / anchor issue
+
+[33mcommit e8c79d225de031ca80e304e59e91628196852898[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 18:02:50 2023 +0100
+
+    Fixed social icons
+
+[33mcommit 58b686240a031282ec77f16477e6d5ffc3933ff3[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 17:40:09 2023 +0100
+
+    Open location in new tab
+
+[33mcommit cf52c0ed4d4b67d817984e36e0b87d1484e32203[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 17:17:00 2023 +0100
+
+    Added analytics
+
+[33mcommit 15ec5ebc63da730277892f5e410c81cba70b94dc[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 16:58:20 2023 +0100
+
+    Fixes
+
+[33mcommit d2fcf7151f9947137c4c852e1b77caa2b3488baf[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 16:55:41 2023 +0100
+
+    Added license
+
+[33mcommit 67185371312b225c8cacdbf73548105ea4335f2a[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 16:54:11 2023 +0100
+
+    Added favicon
+
+[33mcommit b21332dabf10b83d6d2f26b6237fcad004140275[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 15:41:22 2023 +0100
+
+    Update README.md
+
+[33mcommit 9fa5864860bd6e2335afe650fa9edc20146df89d[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 15:40:51 2023 +0100
+
+    Update README.md
+
+[33mcommit 3c13bd111e7c655512fe53d2fc415242b5ba9e2e[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 15:18:39 2023 +0100
+
+    Added prettier
+
+[33mcommit a37891a1db7eda8e148579ba3dffb12262e5c060[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 15:12:33 2023 +0100
+
+    Grammar
+
+[33mcommit 78cc2d981e3065e17cfccb1a816a2386cc86a85f[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 00:17:36 2023 +0100
+
+    Code cleanup
+
+[33mcommit 86df32cc4d5a7c83e8e54387218aae3a69a88f82[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 00:12:35 2023 +0100
+
+    Code cleanup
+
+[33mcommit 0297d899460ccd0e55ea4404a2b021c074439b1f[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 26 00:06:42 2023 +0100
+
+    Added projects
+
+[33mcommit d084a0617c39208161d951fe2a0f296dcd2449ab[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Mon Dec 25 22:21:47 2023 +0100
+
+    Fixes
+
+[33mcommit fb2818473ac1703ccf380fcaed807bcf4085b331[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Mon Dec 25 21:43:25 2023 +0100
+
+    Added social icons
+
+[33mcommit 085de4fac0246ba56c75b4771ced6c1ddc747a2a[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Mon Dec 25 21:30:31 2023 +0100
+
+    Added scroll margin
+
+[33mcommit b7063eb8383bde8a262cca26cac7a2a357f537ae[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Mon Dec 25 21:24:34 2023 +0100
+
+    Added metadata, code cleanup
+
+[33mcommit 71bcfebbb1ddd54767e73961dafdc326dcfc4253[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Mon Dec 25 16:56:56 2023 +0100
+
+    Added command dialog
+
+[33mcommit e92e8b8c1120c0119c0ceecbca82ccea831c3569[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Mon Dec 25 13:42:52 2023 +0100
+
+    Print option, more styling
+
+[33mcommit 2d8529d9be689a4f0509a19de666006f26e8fc61[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Sat Dec 23 23:15:40 2023 +0100
+
+    Base work
+
+[33mcommit 5b55363c37b0d061e59f23d5f4d214edad068ec0[m
+Author: Bartosz Jarocki <bartosz.jarocki@hey.com>
+Date:   Tue Dec 19 20:05:03 2023 +0100
+
+    Initial commit from Create Next App

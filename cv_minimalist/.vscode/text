@@ -1,0 +1,140 @@
+import {
+  ClevertechLogo,
+  ConsultlyLogo,
+  JojoMobileLogo,
+  MonitoLogo,
+  NSNLogo,
+  ParabolLogo,
+} from "@/images/logos";
+import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons";
+
+export const RESUME_DATA = {
+  name: "Muhammad Fadli Irjiyansyah",
+  initials: "Dli",
+  location: "South Jakarta, Indonesia",
+  locationLink: "https://www.google.com/maps/place/South Jakarta",
+  about:
+  "Detail-oriented Data Enthusiast dedicated to delivering high-quality, data-driven solutions",
+  summary: (
+    <>
+      I love crafting dashboards that tell compelling stories, fine-tuning data quality with SQL, and teaming up with others to create meaningful impact.
+      I&apos;m focused on building thoughtful, user-friendly data experiences that help people make better decisions.
+    </>
+  ),
+  avatarUrl: "https://avatars.githubusercontent.com/u/86676501?v=4",
+  personalWebsiteUrl: "",
+  contact: {
+    email: "muhammad.irjiyansyah@gmail.com",
+    tel: "+62 85156212412",
+    social: [
+      {
+        name: "GitHub",
+        url: "https://github.com/Fadliirjiyansy",
+        icon: GitHubIcon,
+      },
+      {
+        name: "LinkedIn",
+        url: "https://www.linkedin.com/in/Fadliirjyansyah/",
+        icon: LinkedInIcon,
+      },
+    ],
+  },
+  education: [
+    {
+      school: "BINUS University",
+      degree: "Bachelor&apos;s Degree in Computer Science",
+      start: "2021",
+      end: "Current",
+    },
+  ],
+  work: [
+    {
+      company: "PT. Benih Investasi Teknologi",
+      link: "https://seeds.finance/about-us",
+      badges: ["Hybrid", "Postgresql", "pyhton", "GCP"],
+      title: "Data Analyst",
+      logo: ConsultlyLogo,
+      start: "2024",
+      end: "2025",
+      description: (
+        <>
+          Monitored, optimized, and maintained data consistency for user acquisition and registration projects
+          valued over 250 million IDR. Scope of responsibilities included data analysis, dynamic dashboard creation, 
+          reporting optimization, and cross-functional collaboration.
+          <ul className="list-inside list-disc">
+            <li>
+            Successfully reduced weekly reporting time by approximately 10 hours through automated, dynamic dashboards.
+            </li>
+            <li>
+            Conducted thorough end-to-end event analyses, identifying key trends and optimizing processes, 
+            resulting in a 10-15% improvement in operational efficiency.
+            </li>
+          </ul>
+        </>
+      ),
+    },
+    {
+      company: "Mbah Gondrong Bot",
+      link: "",
+      badges: [
+        "Remote",
+        "SQL",
+        "AFL",
+        "Pyhton",
+        "Data Vizualization",
+        "Self Employed",
+      ],
+      title: "Developer",
+      logo: ParabolLogo,
+      start: "2020",
+      end: "2021",
+      description: (
+        <>
+          Designed and developed backend systems and interactive data visualizations for financial data analysis and decision-making support. Scope of responsibilities included data-driven chart creation, database management, client
+          relationship management, sales initiatives, and performance forecasting
+          <ul className="list-inside list-disc">
+            <li>
+            Successfully marketed data visualization services, directly contributing approximately 70% of the Project annual net profit.
+            </li>
+            <li>
+            Enhanced stakeholder understanding through innovative dashboards, simplifying complex financial data and facilitating data-driven decisions.
+            </li>
+            <li>
+            Maintained seamless database operations and ensured data accuracy across both XAMPP and server environments.
+            </li>
+          </ul>
+        </>
+      ),
+    },
+  ],
+  skills: [
+    "SQL/Postgresql",
+    "Pyhton/Jupyter Notebook",
+    "Microsoft Office",
+    "Google Cloud Platform/BigQuery",
+    "Data Visualization",
+    "Docker",
+    "Minio",
+    "Looker/PowerBI/Tableau/Amibroker",
+    "Dbeaver",
+    "WSL",
+    "Github",
+    "Cross-Functional Collaboration",
+    "Problem Solving & Analytical Thinking",
+    "Positive Teamwork and Collaboration",
+    "Continuous Learning & Development",
+  ],
+  projects: [
+    {
+      title: "Data Integration and Processing Optimization for Dell DVD Store",
+      techStack: ["Python", "Minio", "Docker", "Postgresql", "Dbeaver", "Google Cloud Platform"],
+      description:
+        "This project aims to streamline the Dell DVD Store data processing by integrating data from a live database, a legacy API, and analytical spreadsheets. The solution focuses on unifying these sources to improve data consistency, accessibility, and decision-making efficiency.",
+      logo: MonitoLogo,
+      link: {
+        label: "Unified Data Workflow",
+        href: "https://github.com/Fadliirjiyansy/ETL-Dell-DVD-Store",
+      },
+    },
+  ],
+} as const;
